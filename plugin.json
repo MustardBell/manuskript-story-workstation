@@ -1,0 +1,23 @@
+{
+  "id": "manuskript.story-workstation",
+  "name": "Story Workstation",
+  "version": "1.0.0",
+  "api_version": 1,
+  "entry_point": "plugin:register",
+  "description": "Dockable timeline, debugger, query, ledger, prose evidence, and revision-pass tools.",
+  "author": "MustardBell",
+  "homepage": "https://github.com/MustardBell/manuskript-story-workstation",
+  "requires": [
+    "references.read",
+    "assertions.read",
+    "timeline.read",
+    "rules.execute",
+    "query.execute",
+    "analysis.prose"
+  ],
+  "optional": [
+    "assertions.write",
+    "workflow.read",
+    "workflow.write"
+  ]
+}
