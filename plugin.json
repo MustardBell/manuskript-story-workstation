@@ -4,7 +4,11 @@
   "version": "1.0.0",
   "api_version": 1,
   "project_formats": {"minimum": 2, "tested_through": 2},
-  "entry_point": "plugin:register",
+  "runtime": {
+    "kind": "python",
+    "module": "plugin",
+    "callable": "register"
+  },
   "description": "Dockable timeline, debugger, query, ledger, prose evidence, and revision-pass tools.",
   "author": "MustardBell",
   "homepage": "https://github.com/MustardBell/manuskript-story-workstation",
