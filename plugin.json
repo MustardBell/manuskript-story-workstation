@@ -3,6 +3,7 @@
   "name": "Story Workstation",
   "version": "1.0.0",
   "api_version": 1,
+  "project_formats": {"minimum": 2, "tested_through": 2},
   "entry_point": "plugin:register",
   "description": "Dockable timeline, debugger, query, ledger, prose evidence, and revision-pass tools.",
   "author": "MustardBell",
