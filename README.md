@@ -17,10 +17,11 @@ Clone this repository into a Manuskript plugin search directory, for example:
 ~/.local/share/manuskript/manuskript/plugins/story_workstation
 ```
 
-The plugin requires Manuskript Plugin API 1 plus the story capabilities first
-published by the MustardBell fork's architectural-principles work. Upstream
-Manuskript releases that do not yet publish those capabilities will mark it
-incompatible rather than loading it partially.
+The plugin targets stable Manuskript Plugin API 1 and project format 2; later
+project formats are tentatively allowed until they can be tested. It also
+requires the story capabilities published by the MustardBell fork. A host or
+project that does not provide the declared API, format, or capabilities marks
+the plugin incompatible or unsatisfied rather than loading it partially.
 
 The plugin contains only presentation and interaction code. Story assertions,
 timeline state, rules, workflow metadata, and analysis algorithms remain in
